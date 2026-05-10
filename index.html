@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KHENOVA — Premium tech solutions in Nairobi. Mobile apps, business systems, professional websites, hosting & domain services.">
+    <title>KHENOVA | Tech Solutions That Elevate Your Business</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ========== PRELOADER ========== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <span class="preloader-logo">KHENOVA</span>
+            <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">K</span>
+                <span class="logo-text">KHENOVA</span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Day/Night Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+                    </svg>
+                </button>
+
+                <!-- CTA Button -->
+                <a href="#contact" class="btn btn-primary header-cta">Get a Quote</a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== MOBILE MENU OVERLAY ========== -->
+    <div class="mobile-menu" id="mobileMenu">
+        <nav class="mobile-menu-inner">
+            <ul class="mobile-nav-list">
+                <li><a href="#about" class="mobile-nav-link">About</a></li>
+                <li><a href="#services" class="mobile-nav-link">Services</a></li>
+                <li><a href="#portfolio" class="mobile-nav-link">Portfolio</a></li>
+                <li><a href="#testimonials" class="mobile-nav-link">Reviews</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary mobile-cta">Get a Quote</a>
+        </nav>
+    </div>
+
+    <main>
+
+        <!-- ========== HERO SECTION ========== -->
+        <section class="hero" id="hero">
+            <div class="hero-bg-image">
+                <img src="images/hero-bg.jpg" alt="KHENOVA Technology Background">
+            </div>
+            <div class="hero-bg-grid"></div>
+            <div class="hero-glow"></div>
+            <div class="container hero-content">
+                <div class="hero-badge animate-fade-up">
+                    <span class="badge-dot"></span>
+                    Nairobi's Trusted Tech Partner Since 2024
+                </div>
+                <h1 class="hero-title animate-fade-up delay-1">
+                    We Build Digital<br>
+                    <span class="gradient-text">Products That</span><br>
+                    Drive Business Growth
+                </h1>
+                <p class="hero-subtitle animate-fade-up delay-2">
+                    From mobile applications to enterprise systems &mdash; we craft
+                    technology solutions that transform ideas into powerful, scalable
+                    digital experiences for businesses across Africa.
+                </p>
+                <div class="hero-actions animate-fade-up delay-3">
+                    <a href="#contact" class="btn btn-primary btn-lg">
+                        Start Your Project
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#services" class="btn btn-outline btn-lg">Explore Services</a>
+                </div>
+                <div class="hero-stats animate-fade-up delay-4">
+                    <div class="stat">
+                        <span class="stat-number" data-count="50">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="35">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="99">0</span><span class="stat-percent">%</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section class="section about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content reveal">
+                        <span class="section-tag">About Us</span>
+                        <h2 class="section-title">
+                            A Tech Studio Built on <span class="gradient-text">Innovation & Trust</span>
+                        </h2>
+                        <p class="about-text">
+                            KHENOVA was founded with a clear mission: to bridge the gap between ambitious
+                            businesses and the technology they need to thrive. Based in the heart of Nairobi
+                            on Jam Street, we are a team of passionate computer scientists, designers, and
+                            developers who believe that great software can transform any business.
+                        </p>
+                        <p class="about-text">
+                            We don't just write code &mdash; we study your business, understand your
+                            customers, and engineer solutions that are tailored, scalable, and built to
+                            last. Whether you're a startup launching your first app or an established
+                            enterprise needing a custom system, KHENOVA delivers excellence at every step.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                </div>
+                                <div>
+                                    <strong>Reliable & Secure</strong>
+                                    <span>Enterprise-grade security in every project</span>
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                                </div>
+                                <div>
+                                    <strong>Fast Delivery</strong>
+                                    <span>Agile workflows for rapid deployment</span>
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                </div>
+                                <div>
+                                    <strong>Dedicated Support</strong>
+                                    <span>24/7 maintenance and technical assistance</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual reveal">
+                        <div class="about-team-image">
+                            <img src="images/about-team.jpg" alt="KHENOVA Development Team">
+                        </div>
+                        <div class="about-card-stack">
+                            <div class="about-card card-1">
+                                <div class="card-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                                </div>
+                                <span>Web Development</span>
+                            </div>
+                            <div class="about-card card-2">
+                                <div class="card-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+                                </div>
+                                <span>Mobile Apps</span>
+                            </div>
+                            <div class="about-card card-3">
+                                <div class="card-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                                </div>
+                                <span>Business Systems</span>
+                            </div>
+                        </div>
+                        <div class="about-years">
+                            <span class="years-number">2+</span>
+                            <span class="years-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SERVICES SECTION ========== -->
+        <section class="section services" id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">What We Do</span>
+                    <h2 class="section-title">
+                        Services Crafted for <span class="gradient-text">Your Success</span>
+                    </h2>
+                    <p class="section-desc">
+                        We offer end-to-end digital solutions designed to help businesses operate
+                        smarter, reach more customers, and scale with confidence.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1: Mobile Apps -->
+                    <article class="service-card reveal">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="5" y="2" width="14" height="20" rx="2"/>
+                                <path d="M12 18h.01"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Mobile App Development</h3>
+                        <p class="service-desc">
+                            Native and cross-platform mobile applications for iOS and Android.
+                            We build intuitive, high-performance apps that your users will love,
+                            from concept to App Store launch.
+                        </p>
+                        <ul class="service-tags">
+                            <li>iOS</li><li>Android</li><li>Flutter</li><li>React Native</li>
+                        </ul>
+                    </article>
+
+                    <!-- Service 2: Business Systems -->
+                    <article class="service-card reveal">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Business Management Systems</h3>
+                        <p class="service-desc">
+                            Custom ERP, POS, and management software for restaurants, gyms,
+                            inventory, and more. Streamline your operations with intelligent
+                            systems built around your workflows.
+                        </p>
+                        <ul class="service-tags">
+                            <li>Restaurant POS</li><li>Gym Mgmt</li><li>Inventory</li><li>ERP</li>
+                        </ul>
+                    </article>
+
+                    <!-- Service 3: Websites -->
+                    <article class="service-card reveal">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                <path d="M8 21h8M12 17v4"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Professional Websites</h3>
+                        <p class="service-desc">
+                            Stunning, responsive websites that convert visitors into customers.
+                            From landing pages to complex web applications, we deliver pixel-perfect
+                            designs with blazing-fast performance.
+                        </p>
+                        <ul class="service-tags">
+                            <li>Corporate</li><li>E-Commerce</li><li>Portfolio</li><li>Web Apps</li>
+                        </ul>
+                    </article>
+
+                    <!-- Service 4: Hosting & Domain -->
+                    <article class="service-card reveal">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Hosting & Domain Services</h3>
+                        <p class="service-desc">
+                            Hassle-free web hosting, domain registration, SSL certificates, and
+                            server management. We handle the infrastructure so you can focus on
+                            growing your business.
+                        </p>
+                        <ul class="service-tags">
+                            <li>Shared Hosting</li><li>Cloud</li><li>Domains</li><li>SSL</li>
+                        </ul>
+                    </article>
+
+                    <!-- Service 5: UI/UX Design -->
+                    <article class="service-card reveal">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                                <path d="M2 2l7.586 7.586"/>
+                                <circle cx="11" cy="11" r="2"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="service-desc">
+                            User-centered design that balances aesthetics with functionality.
+                            We create wireframes, prototypes, and polished interfaces that deliver
+                            seamless digital experiences.
+                        </p>
+                        <ul class="service-tags">
+                            <li>Wireframes</li><li>Prototyping</li><li>Figma</li><li>Design Systems</li>
+                        </ul>
+                    </article>
+
+                    <!-- Service 6: Maintenance & Support -->
+                    <article class="service-card reveal">
+                        <div class="service-icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Maintenance & Support</h3>
+                        <p class="service-desc">
+                            Ongoing technical support, bug fixes, feature updates, and performance
+                            monitoring. We keep your digital products running smoothly long after
+                            launch.
+                        </p>
+                        <ul class="service-tags">
+                            <li>Bug Fixes</li><li>Updates</li><li>Monitoring</li><li>24/7 Support</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PORTFOLIO SECTION ========== -->
+        <section class="section portfolio" id="portfolio">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Our Work</span>
+                    <h2 class="section-title">
+                        Projects That <span class="gradient-text">Speak Results</span>
+                    </h2>
+                    <p class="section-desc">
+                        A selection of recent work that showcases our expertise across
+                        mobile, web, and enterprise solutions.
+                    </p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <article class="portfolio-card portfolio-card-lg reveal">
+                        <div class="portfolio-image">
+                            <img src="images/portfolio-dinesmart.jpg" alt="DineSmart POS System" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Web Application</span>
+                                <h3 class="portfolio-title">DineSmart POS</h3>
+                                <p class="portfolio-desc">Restaurant management system with real-time order tracking, inventory management, and analytics dashboard.</p>
+                                <div class="portfolio-tech">
+                                    <span>React</span><span>Node.js</span><span>PostgreSQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card reveal">
+                        <div class="portfolio-image">
+                            <img src="images/portfolio-fittrack.jpg" alt="FitTrack Pro Mobile App" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Mobile App</span>
+                                <h3 class="portfolio-title">FitTrack Pro</h3>
+                                <p class="portfolio-desc">Gym management & fitness tracking mobile app with member subscriptions and workout plans.</p>
+                                <div class="portfolio-tech">
+                                    <span>Flutter</span><span>Firebase</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card reveal">
+                        <div class="portfolio-image">
+                            <img src="images/portfolio-stockflow.jpg" alt="StockFlow Inventory System" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Business System</span>
+                                <h3 class="portfolio-title">StockFlow Inventory</h3>
+                                <p class="portfolio-desc">Multi-warehouse inventory system with barcode scanning, supplier management, and reporting.</p>
+                                <div class="portfolio-tech">
+                                    <span>Python</span><span>Django</span><span>MySQL</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card reveal">
+                        <div class="portfolio-image">
+                            <img src="images/portfolio-safarihomes.jpg" alt="SafariHomes Real Estate Website" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">Corporate Website</span>
+                                <h3 class="portfolio-title">SafariHomes Ke</h3>
+                                <p class="portfolio-desc">Premium real estate website with virtual tours, property search, and lead generation system.</p>
+                                <div class="portfolio-tech">
+                                    <span>Next.js</span><span>Tailwind</span><span>Sanity</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="portfolio-card portfolio-card-lg reveal">
+                        <div class="portfolio-image">
+                            <img src="images/portfolio-nairobimarket.jpg" alt="NairobiMarket E-Commerce Platform" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <span class="portfolio-category">E-Commerce Platform</span>
+                                <h3 class="portfolio-title">NairobiMarket Online</h3>
+                                <p class="portfolio-desc">Multi-vendor e-commerce platform connecting local artisans with buyers across Kenya, featuring M-Pesa integration.</p>
+                                <div class="portfolio-tech">
+                                    <span>React</span><span>Node.js</span><span>M-Pesa API</span><span>MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROCESS SECTION ========== -->
+        <section class="section process" id="process">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">How We Work</span>
+                    <h2 class="section-title">
+                        Our Proven <span class="gradient-text">Development Process</span>
+                    </h2>
+                    <p class="section-desc">
+                        A streamlined four-step approach that ensures transparency, quality, and
+                        on-time delivery for every project we undertake.
+                    </p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-step reveal">
+                        <div class="step-number">01</div>
+                        <h3 class="step-title">Discovery & Planning</h3>
+                        <p class="step-desc">
+                            We start by understanding your business goals, target audience, and
+                            technical requirements. This phase includes research, competitive
+                            analysis, and creating a detailed project roadmap with clear milestones.
+                        </p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">02</div>
+                        <h3 class="step-title">Design & Prototype</h3>
+                        <p class="step-desc">
+                            Our designers create wireframes and interactive prototypes that bring
+                            your vision to life. You'll review and provide feedback before we
+                            move to development, ensuring alignment at every stage.
+                        </p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">03</div>
+                        <h3 class="step-title">Development & Testing</h3>
+                        <p class="step-desc">
+                            Using agile methodology, our engineers build your solution in
+                            iterative sprints. Rigorous QA testing ensures every feature works
+                            flawlessly across all devices and browsers.
+                        </p>
+                    </div>
+                    <div class="process-step reveal">
+                        <div class="step-number">04</div>
+                        <h3 class="step-title">Launch & Support</h3>
+                        <p class="step-desc">
+                            We handle deployment, domain configuration, hosting setup, and
+                            go-live. Post-launch, our support team monitors performance and
+                            provides ongoing maintenance to keep everything running smoothly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== TESTIMONIALS SECTION ========== -->
+        <section class="section testimonials" id="testimonials">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Client Reviews</span>
+                    <h2 class="section-title">
+                        Trusted by Businesses <span class="gradient-text">Across Nairobi</span>
+                    </h2>
+                    <p class="section-desc">
+                        Don't just take our word for it. Here's what our clients have to say
+                        about working with KHENOVA.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card reveal">
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "KHENOVA built us a restaurant management system that completely
+                            transformed our operations. Orders are faster, inventory is tracked
+                            automatically, and our revenue has increased by 40%. Absolutely
+                            phenomenal team!"
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JM</div>
+                            <div>
+                                <strong>Xasan Bilow</strong>
+                                <span>Owner, Sogal Restaurant</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card reveal">
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "The mobile app KHENOVA developed for our gym has been a game-changer.
+                            Our members can book classes, track workouts, and make payments
+                            directly from their phones. The team was responsive and delivered
+                            ahead of schedule."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AO</div>
+                            <div>
+                                <strong>Ali Mohamed</strong>
+                                <span>Manager, FitHub Gym Nairobi</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card reveal">
+                        <div class="testimonial-rating">
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="#4caf50" width="18" height="18"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        </div>
+                        <blockquote class="testimonial-text">
+                            "Professional, creative, and incredibly talented. KHENOVA designed
+                            and built our e-commerce website from scratch. The result exceeded
+                            our expectations and our online sales tripled within the first three
+                            months of launch."
+                        </blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">FN</div>
+                            <div>
+                                <strong>Fatuma Ahmed</strong>
+                                <span>Founder, Zawadi Crafts Kenya</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2 class="section-title">
+                            Let's Build Something <span class="gradient-text">Amazing Together</span>
+                        </h2>
+                        <p class="contact-desc">
+                            Ready to bring your project to life? Reach out to us and let's
+                            discuss how we can help your business grow with the right technology.
+                        </p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div>
+                                    <strong>Visit Us</strong>
+                                    <span>Jam Street, Nairobi, Kenya</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                </div>
+                                <div>
+                                    <strong>Email Us</strong>
+                                    <span>sadaqpoet@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                </div>
+                                <div>
+                                    <strong>Call Us</strong>
+                                    <span>+256753747268</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="#" class="social-link" aria-label="Twitter / X">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrap reveal">
+                        <form class="contact-form" id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name</label>
+                                <div class="form-input-wrap">
+                                    <svg class="form-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                                    <input type="text" id="name" name="name" class="form-input" placeholder="John Doe" required>
+                                </div>
+                                <span class="form-error" id="nameError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <div class="form-input-wrap">
+                                    <svg class="form-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                                </div>
+                                <span class="form-error" id="emailError"></span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <div class="form-input-wrap">
+                                        <svg class="form-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+254 700 000 000">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="service" class="form-label">Service Needed</label>
+                                    <div class="form-input-wrap">
+                                        <svg class="form-input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                                        <select id="service" name="service" class="form-input" required>
+                                            <option value="" disabled selected>Select a service</option>
+                                            <option value="mobile-app">Mobile App Development</option>
+                                            <option value="business-system">Business Management System</option>
+                                            <option value="website">Professional Website</option>
+                                            <option value="hosting">Hosting & Domain</option>
+                                            <option value="ui-ux">UI/UX Design</option>
+                                            <option value="maintenance">Maintenance & Support</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="budget" class="form-label">Estimated Budget</label>
+                                <div class="budget-options">
+                                    <label class="budget-chip">
+                                        <input type="radio" name="budget" value="under-50k">
+                                        <span>Under KES 50K</span>
+                                    </label>
+                                    <label class="budget-chip">
+                                        <input type="radio" name="budget" value="50k-200k">
+                                        <span>KES 50K - 200K</span>
+                                    </label>
+                                    <label class="budget-chip">
+                                        <input type="radio" name="budget" value="200k-500k">
+                                        <span>KES 200K - 500K</span>
+                                    </label>
+                                    <label class="budget-chip">
+                                        <input type="radio" name="budget" value="500k-plus">
+                                        <span>KES 500K+</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Project Details</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your project, goals, and timeline..." rows="5" required></textarea>
+                                <span class="form-error" id="messageError"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-lg btn-full" id="submitBtn">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading">
+                                    <svg class="spinner" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+                                    Sending...
+                                </span>
+                                <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                        </form>
+
+                        <!-- Success Message -->
+                        <div class="form-success" id="formSuccess">
+                            <div class="success-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            </div>
+                            <h3>Message Sent Successfully!</h3>
+                            <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+                            <button class="btn btn-outline" id="sendAnother">Send Another Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo">
+                        <span class="logo-icon">K</span>
+                        <span class="logo-text">KHENOVA</span>
+                    </a>
+                    <p class="footer-tagline">
+                        Empowering businesses across Africa with innovative,
+                        reliable, and scalable technology solutions.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Twitter / X">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">Business Systems</a></li>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Hosting & Domain</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Jam Street, Nairobi</li>
+                        <li>hello@khenova.tech</li>
+                        <li>+254 700 000 000</li>
+                        <li>Mon - Fri: 8AM - 6PM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 KHENOVA. All rights reserved.</p>
+                <p>Designed & Built with passion in Nairobi, Kenya.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
