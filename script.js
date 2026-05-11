@@ -223,43 +223,89 @@
 
     /* ========== CONTACT FORM ========== */
     function initContactForm() {
-        if (!contactForm) return;
+    if (!contactForm) return;
 
-        const submitBtn = $('#submitBtn');
+    const submitBtn = $('#submitBtn');
+    const WORKER_URL = 'https://contact-form-mailer.sadaqpoet.workers.dev';
 
-        contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
+    contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        clearErrors();
 
-            // Clear previous errors
-            clearErrors();
+        if (!validateForm()) return;
 
-            // Validate
-            if (!validateForm()) return;
+        // Show loading state
+        submitBtn.classList.add('loading');
+        submitBtn.disabled = true;
 
-            // Show loading state
-            submitBtn.classList.add('loading');
-            submitBtn.disabled = true;
+        // Get Turnstile token
+        const turnstileToken = turnstile.getResponse();
+        if (!turnstileToken) {
+            alert('Please complete the security check.');
+            submitBtn.classList.remove('loading');
+            submitBtn.disabled = false;
+            return;
+        }
 
-            // Simulate form submission (replace with actual endpoint)
-            setTimeout(() => {
-                submitBtn.classList.remove('loading');
-                submitBtn.disabled = false;
+        // Build the email body
+        const name = $('#name').value.trim();
+        const email = $('#email').value.trim();
+        const phone = $('#phone').value.trim();
+        const service = $('#service').value;
+        const budget = document.querySelector('input[name="budget"]:checked')?.value || 'Not specified';
+        const message = $('#message').value.trim();
 
-                // Hide form, show success
+        const text =
+`New contact message from ${name}
+
+Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Service: ${service}
+Budget: ${budget}
+Message: ${message}`;
+
+        const payload = {
+            subject: `Website enquiry from ${name}`,
+            text: text,
+            replyTo: email,
+            turnstileToken: turnstileToken,
+        };
+
+        try {
+            const response = await fetch(WORKER_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+
+            const result = await response.json();
+
+            if (response.ok && result.ok) {
+                // Success
                 contactForm.style.display = 'none';
                 formSuccess.classList.add('show');
-            }, 2000);
-        });
-
-        // Send another message
-        if (sendAnother) {
-            sendAnother.addEventListener('click', () => {
-                formSuccess.classList.remove('show');
-                contactForm.style.display = 'flex';
-                contactForm.reset();
-            });
+            } else {
+                alert('Failed to send. Please try again later.');
+            }
+        } catch (error) {
+            alert('Network error. Check your connection.');
+        } finally {
+            submitBtn.classList.remove('loading');
+            submitBtn.disabled = false;
+            turnstile.reset();
         }
+    });
+
+    // "Send Another Message" - keep as is
+    if (sendAnother) {
+        sendAnother.addEventListener('click', () => {
+            formSuccess.classList.remove('show');
+            contactForm.style.display = 'flex';
+            contactForm.reset();
+        });
     }
+}
 
     function validateForm() {
         let isValid = true;
